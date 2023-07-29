@@ -11,18 +11,30 @@ Troubleshooting Info:
 - klwp version: "specify the version of klwp you are using, ex: v3.73b"
 - phone model: "specify the make and model of your phone, ex: samsung galaxy s21"
 
-- Let's Start with `dhrishti_ts1`
+---
+
+Let's Start with `dhrishti_ts1.klwp`
 After you load the preset you should see a screen like this.
+
+### Dhrishti TS1
 ![ts1](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/aa4989cf-d6ca-4e86-9550-120143a7d572)
 
-- If you can see a similar screen then lets load the next one, `dhrishti_ts2`
+- If you can see a similar screen then lets load the next one, `dhrishti_ts2.klwp`
+
+### Dhrishti TS2
 ![ts2](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/e85a4d7c-bfd6-49f4-a8f7-d63e3d8b2437)
 
-- Next load `dhrishti_ts3`
+- Next load `dhrishti_ts3.klwp`
+
+### Dhrishti TS3
 ![ts3](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/cb812470-413b-4551-8b3a-93dbf8b203b0)
 
-- Next load `dhrishti_ts4`
+- Next load `dhrishti_ts4.klwp`
+
+### Dhrishti TS4
 ![ts4](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/88226324-3038-4c15-840c-5ddc30ebdf67)
 
-- Next load `dhrishti_ts5`
+- Next load `dhrishti_ts5.klwp`
+
+### Dhrishti TS
 ![ts5](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/162fd9e8-f0ca-4853-95b0-437520a87b8e)
