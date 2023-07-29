@@ -3,7 +3,7 @@ Welcome to the dhrishti-for-klwp wiki!
 Here you will find all the info related to preset and some faq.
 
 - how to change the colors
-- how to change the speed dial
+- [how to change the speed dial](## Change any Speed Dial)
 - how to change the favorite apps
 
 # Initial Setup
@@ -27,13 +27,13 @@ Preset is imported but Having issues loading preset.
 Kindly download the troubleshooting version and Load each version one by one to test.
 - A preview of each version is shown below.
 - If your screen looks identical to what you see in the preview then continue to load the next version until you find a version that doesn't load.
-- If and when you find a version that doesn't load, Kindly write a comment with the following details,
+- If and when you find a version that doesn't load, Kindly write a comment [here](https://www.reddit.com/r/kustom/comments/15b5j88/dhrishtiforklwp/) with the following details,
 
 Troubleshooting Info:
-version: "specify the version that is not loading for you, ex: dhrishti_ts4"
-android version: "specify the version of android you are using , ex: android 12 (specify the rom name and version if you are using a custom rom)"
-klwp version: "specify the version of klwp you are using, ex: v3.73b"
-phone model: "specify the model of your phone, ex: samsung galaxy s21"
+- version: "specify the version that is not loading for you, ex: dhrishti_ts4"
+- android version: "specify the version of android you are using , ex: android 12 (specify the rom name and version if you are using a custom rom)"
+- klwp version: "specify the version of klwp you are using, ex: v3.73b"
+- phone model: "specify the make and model of your phone, ex: samsung galaxy s21"
 
 - Let's Start with `dhrishti_ts1`
 After you load the preset you should see a screen like this.
