@@ -36,5 +36,5 @@ After you load the preset you should see a screen like this.
 
 - Next load `dhrishti_ts5.klwp`
 
-### Dhrishti TS
+### Dhrishti TS5
 ![ts5](https://github.com/nfragment/dhrishti-for-klwp/assets/60932371/162fd9e8-f0ca-4853-95b0-437520a87b8e)
