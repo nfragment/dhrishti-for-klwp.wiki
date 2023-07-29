@@ -20,4 +20,4 @@ After you load the preset there are a number of things that you can configure to
 - Choose your desired contact from the list
 
 # Troubleshooting
-## [[Issue-1]]
+## [[Issue 1: Preset is imported but not loading|Issue-1]]
