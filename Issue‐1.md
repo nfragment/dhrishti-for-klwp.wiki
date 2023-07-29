@@ -1,5 +1,4 @@
-## Issue 1:
-Preset is imported but Having issues loading preset.
+## Preset is imported but Having issues loading preset.
 
 Kindly download the troubleshooting version and Load each version one by one to test.
 - A preview of each version is shown below.
